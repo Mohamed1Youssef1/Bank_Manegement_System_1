@@ -1,0 +1,5 @@
+﻿  Project 1_ Bank1.cpp
+D:\Programming_Courses\Course 7\Project 1_ Bank1\Project 1_ Bank1\Project 1_ Bank1.cpp(30,23): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+D:\Programming_Courses\Course 7\Project 1_ Bank1\Project 1_ Bank1\Project 1_ Bank1.cpp(372,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+D:\Programming_Courses\Course 7\Project 1_ Bank1\Project 1_ Bank1\Project 1_ Bank1.cpp(411,1): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+  Project 1_ Bank1.vcxproj -> D:\Programming_Courses\Course 7\Project 1_ Bank1\x64\Debug\Project 1_ Bank1.exe
